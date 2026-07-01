@@ -768,7 +768,7 @@ function setup() {
 }
 
 function draw() {
-  let frame = frameCount;
+  let frame = frameCount - 1; // 0-indexed
   let t = frame / FPS;
   let audio = getAudioFeatures(frame);
   let transT = getTransitionT(frame);
